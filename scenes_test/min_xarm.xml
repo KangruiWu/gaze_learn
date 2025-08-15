@@ -1,0 +1,8 @@
+<mujoco model="mini_xarm7">
+  <!-- 只包含地面和平衡重力，关键是 include -->
+  <option gravity="0 0 -9.81" timestep="0.002"/>
+  <include file="../third_party/mujoco_menagerie/ufactory_xarm7/xarm7.xml"/>
+  <worldbody>
+    <geom type="plane" size="5 5 0.1" rgba="0.9 0.9 0.9 1"/>
+  </worldbody>
+</mujoco>

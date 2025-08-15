@@ -1,0 +1,115 @@
+<mujoco model="xarm7_tangram_scene">
+    <!-- 编译和物理选项 -->
+    <compiler angle="radian" inertiafromgeom="true"/>
+    <option gravity="0 0 -9.81" timestep="0.002"/>
+
+    <!-- 资源定义：机器人和七巧板的网格文件 -->
+    <asset>
+        <!-- xArm7 机械臂各部分的网格 -->
+        <mesh name="xarm_link1" file="xarm7_link1.stl"/>
+        <mesh name="xarm_link2" file="xarm7_link2.stl"/>
+        <mesh name="xarm_link3" file="xarm7_link3.stl"/>
+        <mesh name="xarm_link4" file="xarm7_link4.stl"/>
+        <mesh name="xarm_link5" file="xarm7_link5.stl"/>
+        <mesh name="xarm_link6" file="xarm7_link6.stl"/>
+        <mesh name="xarm_link7" file="xarm7_link7.stl"/>
+        <!-- 七巧板各组件的网格 -->
+        <mesh name="tangram_piece1" file="tangram_big_triangle1.stl"/> 
+        <mesh name="tangram_piece2" file="tangram_big_triangle2.stl"/>
+        <mesh name="tangram_piece3" file="tangram_medium_triangle.stl"/>
+        <mesh name="tangram_piece4" file="tangram_small_triangle1.stl"/>
+        <mesh name="tangram_piece5" file="tangram_small_triangle2.stl"/>
+        <mesh name="tangram_piece6" file="tangram_square.stl"/>
+        <mesh name="tangram_piece7" file="tangram_parallelogram.stl"/>
+    </asset>
+
+    <worldbody>
+        <!-- 固定桌子：长方体几何，顶部位于 z=0 平面 -->
+        <body name="table" pos="0 0 0">
+            <geom name="table_top" type="box" size="0.5 0.5 0.05" pos="0 0 -0.05" 
+                  rgba="0.7 0.5 0.3 1" material=""/> 
+            <!-- 上述 geom 定义了一个 1x1x0.1 m 的桌面（厚度0.1m，表面在z=0） -->
+        </body>
+
+        <!-- xArm7 机械臂基座，安装在桌子上方 (例如桌面中心) -->
+        <body name="xarm7_base" pos="0 0 0.0">
+            <!-- 基座关节：绕竖直轴旋转 -->
+            <joint name="joint1" type="hinge" axis="0 0 1" pos="0 0 0" range="-180 180"/>
+            <!-- 基座几何（可选，可用mesh或简单形状） -->
+            <geom type="mesh" mesh="xarm_link1" name="link1_geom" mass="2.0" rgba="0.8 0.8 0.8 1"/>
+
+            <!-- 连杆2 -->
+            <body name="link2" pos="0 0 0.2">
+                <joint name="joint2" type="hinge" axis="0 1 0" pos="0 0 0" range="-180 180"/>
+                <geom type="mesh" mesh="xarm_link2" name="link2_geom" mass="1.5" rgba="0.8 0.8 0.8 1"/>
+                
+                <!-- 连杆3 -->
+                <body name="link3" pos="0 0 0.3">
+                    <joint name="joint3" type="hinge" axis="0 1 0" pos="0 0 0" range="-180 180"/>
+                    <geom type="mesh" mesh="xarm_link3" name="link3_geom" mass="1.0" rgba="0.8 0.8 0.8 1"/>
+                    
+                    <!-- 连杆4 -->
+                    <body name="link4" pos="0 0 0.25">
+                        <joint name="joint4" type="hinge" axis="0 0 1" pos="0 0 0" range="-180 180"/>
+                        <geom type="mesh" mesh="xarm_link4" name="link4_geom" mass="0.8" rgba="0.8 0.8 0.8 1"/>
+                        
+                        <!-- 连杆5 -->
+                        <body name="link5" pos="0 0 0.2">
+                            <joint name="joint5" type="hinge" axis="0 1 0" pos="0 0 0" range="-180 180"/>
+                            <geom type="mesh" mesh="xarm_link5" name="link5_geom" mass="0.5" rgba="0.8 0.8 0.8 1"/>
+                            
+                            <!-- 连杆6 -->
+                            <body name="link6" pos="0 0 0.15">
+                                <joint name="joint6" type="hinge" axis="0 0 1" pos="0 0 0" range="-180 180"/>
+                                <geom type="mesh" mesh="xarm_link6" name="link6_geom" mass="0.3" rgba="0.8 0.8 0.8 1"/>
+                                
+                                <!-- 连杆7（末端执行器基座） -->
+                                <body name="link7" pos="0 0 0.15">
+                                    <joint name="joint7" type="hinge" axis="0 1 0" pos="0 0 0" range="-180 180"/>
+                                    <geom type="mesh" mesh="xarm_link7" name="link7_geom" mass="0.2" rgba="0.8 0.8 0.8 1"/>
+                                    <!-- （如果有夹爪，可在此处添加夹爪的body和joint；此处略） -->
+                                </body>
+                            </body>
+                        </body>
+                    </body>
+                </body>
+            </body>
+        </body>
+
+        <!-- 七巧板组件：无 joint，具有质量的 mesh 几何，放置在桌面上 -->
+        <body name="tangram_piece1" pos="0.2 0.0 0.01">
+            <geom name="piece1_geom" type="mesh" mesh="tangram_piece1" mass="0.1" 
+                  rgba="0.9 0.1 0.1 1" friction="1 0.5 0.005"/>
+        </body>
+        <body name="tangram_piece2" pos="0.0 -0.2 0.01">
+            <geom name="piece2_geom" type="mesh" mesh="tangram_piece2" mass="0.1" 
+                  rgba="0.9 0.6 0.1 1" friction="1 0.5 0.005"/>
+        </body>
+        <body name="tangram_piece3" pos="-0.2 0.0 0.01">
+            <geom name="piece3_geom" type="mesh" mesh="tangram_piece3" mass="0.1" 
+                  rgba="0.1 0.6 0.9 1" friction="1 0.5 0.005"/>
+        </body>
+        <body name="tangram_piece4" pos="0.1 0.15 0.01">
+            <geom name="piece4_geom" type="mesh" mesh="tangram_piece4" mass="0.1" 
+                  rgba="0.1 0.9 0.1 1" friction="1 0.5 0.005"/>
+        </body>
+        <body name="tangram_piece5" pos="-0.1 -0.15 0.01">
+            <geom name="piece5_geom" type="mesh" mesh="tangram_piece5" mass="0.1" 
+                  rgba="0.1 0.9 0.6 1" friction="1 0.5 0.005"/>
+        </body>
+        <body name="tangram_piece6" pos="0.15 -0.05 0.01">
+            <geom name="piece6_geom" type="mesh" mesh="tangram_piece6" mass="0.1" 
+                  rgba="0.5 0.5 0.5 1" friction="1 0.5 0.005"/>
+        </body>
+        <body name="tangram_piece7" pos="-0.15 0.05 0.01">
+            <geom name="piece7_geom" type="mesh" mesh="tangram_piece7" mass="0.1" 
+                  rgba="0.7 0.3 0.9 1" friction="1 0.5 0.005"/>
+        </body>
+    </worldbody>
+
+    <!-- 初始关键帧：设定 xArm7 七个关节的初始角度（示例值） -->
+    <keyframe>
+        <!-- 提供7个角值，对应 joint1~joint7 的初始位置 -->
+        <key name="home" time="0" qpos="0 0 0 0 0 0 0"/>
+    </keyframe>
+</mujoco>

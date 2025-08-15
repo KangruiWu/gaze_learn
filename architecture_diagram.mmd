@@ -1,0 +1,12 @@
+%% Architecture Diagram
+graph LR
+    Operator["Operator Hand Movements"] --> Controller["Physical Controller"]
+    Gaze["Gaze Tracker"] --> Control["Assistive Control Logic"]
+    Controller --> Control
+    Control --> SimRobot["Simulated Robot (MuJoCo)"]
+    SimRobot --> Logger["Data Logger"]
+    Logger --> Dataset["Recorded Dataset"]
+    SimRobot --> Feedback["Visual Feedback"]
+    Feedback --> Operator
+    classDef comp fill:#e0f7fa,stroke:#333,stroke-width:1px;
+    class Operator,Controller,Gaze,Control,SimRobot,Logger,Dataset,Feedback comp;
