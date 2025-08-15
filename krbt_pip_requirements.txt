@@ -1,0 +1,415 @@
+absl-py==2.2.2
+action-msgs==2.0.2
+action-tutorials-interfaces==0.33.5
+action-tutorials-py==0.33.5
+actionlib-msgs==5.3.6
+aiohappyeyeballs==2.6.1
+aiohttp==3.12.13
+aiosignal==1.3.2
+ament-cmake-test==2.5.4
+ament-copyright==0.17.2
+ament-cppcheck==0.17.2
+ament-cpplint==0.17.2
+ament-flake8==0.17.2
+ament-index-python==1.8.1
+ament-lint==0.17.2
+ament-lint-cmake==0.17.2
+ament-package==0.16.4
+ament-pep257==0.17.2
+ament-uncrustify==0.17.2
+ament-xmllint==0.17.2
+angles==1.16.0
+annotated-types==0.7.0
+ansitable==0.11.4
+antlr4-python3-runtime==4.9.3
+asttokens @ file:///croot/asttokens_1743630435401/work
+async-timeout==5.0.1
+attrs==25.3.0
+av==15.0.0
+backcall==0.2.0
+beautifulsoup4==4.13.4
+bleach==6.2.0
+blinker==1.9.0
+Brotli @ file:///home/conda/feedstock_root/build_artifacts/brotli-split_1648883617327/work
+builtin-interfaces==2.0.2
+certifi==2025.8.3
+cffi @ file:///home/conda/feedstock_root/build_artifacts/cffi_1636046050867/work
+cfgv==3.4.0
+charset-normalizer @ file:///home/conda/feedstock_root/build_artifacts/charset-normalizer_1746214863626/work
+click==8.2.1
+cloudpickle==3.1.1
+cmake==4.0.3
+cmeel==0.57.3
+cmeel-assimp==5.4.3.1
+cmeel-boost==1.87.0.1
+cmeel-console-bridge==1.0.2.3
+cmeel-octomap==1.10.0
+cmeel-qhull==8.0.2.1
+cmeel-tinyxml2==10.0.0
+cmeel-urdfdom==4.0.1
+cmeel-zlib==1.3.1
+coal-library==3.0.1
+colorama @ file:///home/conda/feedstock_root/build_artifacts/colorama_1733218098505/work
+colored==2.3.0
+comm @ file:///croot/comm_1709322850197/work
+composition-interfaces==2.0.2
+contourpy==1.3.2
+cv-bridge==4.1.0
+cycler==0.12.1
+Cython==3.1.2
+dataclasses @ file:///home/conda/feedstock_root/build_artifacts/dataclasses_1628958434797/work
+datasets==3.6.0
+debugpy @ file:///croot/debugpy_1736267418885/work
+decorator @ file:///opt/conda/conda-bld/decorator_1643638310831/work
+deepdiff==8.5.0
+defusedxml==0.7.1
+demo-nodes-py==0.33.5
+diagnostic-msgs==5.3.6
+diffusers==0.34.0
+dill==0.3.8
+distlib==0.3.9
+dm-env==1.6
+dm-tree==0.1.9
+dm_control==1.0.31
+docopt==0.6.2
+docstring_parser==0.16
+domain-coordinator==0.12.0
+draccus==0.10.0
+drake==1.39.0
+dynamixel_sdk==3.7.51
+easyhid==0.0.10
+eigenpy==3.10.3
+einops==0.8.1
+eiquadprog==1.2.9
+etils==1.12.2
+evdev==1.9.2
+example-interfaces==0.12.0
+examples-rclpy-executors==0.19.5
+examples-rclpy-minimal-action-client==0.19.5
+examples-rclpy-minimal-action-server==0.19.5
+examples-rclpy-minimal-client==0.19.5
+examples-rclpy-minimal-publisher==0.19.5
+examples-rclpy-minimal-service==0.19.5
+examples-rclpy-minimal-subscriber==0.19.5
+exceptiongroup @ file:///croot/exceptiongroup_1706031385326/work
+executing @ file:///opt/conda/conda-bld/executing_1646925071911/work
+Farama-Notifications==0.0.4
+fastjsonschema==2.21.1
+filelock @ file:///home/conda/feedstock_root/build_artifacts/filelock_1741969488311/work
+Flask==3.1.1
+fonttools==4.58.2
+frozenlist==1.7.0
+fsspec==2025.3.0
+# Editable install with no version control (gello==0.0.1)
+-e /home/krw517/mujoco-learning/gello_software
+geometry-msgs==5.3.6
+gitdb==4.0.12
+GitPython==3.1.44
+glfw==2.9.0
+grpcio==1.71.0
+gym==0.26.2
+gym-notices==0.0.8
+gymnasium==0.29.1
+h2 @ file:///home/conda/feedstock_root/build_artifacts/h2_1738578511449/work
+h5py==3.14.0
+hf-xet==1.1.5
+hf_transfer==0.1.9
+hidapi==0.14.0.post4
+hpack @ file:///home/conda/feedstock_root/build_artifacts/hpack_1737618293087/work
+huggingface_hub @ file:///home/conda/feedstock_root/build_artifacts/huggingface_hub_1747670838042/work
+hydra-core==1.3.2
+hyperframe @ file:///home/conda/feedstock_root/build_artifacts/hyperframe_1737618333194/work
+identify==2.6.12
+idna @ file:///home/conda/feedstock_root/build_artifacts/idna_1733211830134/work
+image-geometry==4.1.0
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+importlib_metadata==8.7.0
+importlib_resources==6.5.2
+inquirerpy==0.3.4
+interactive-markers==2.5.4
+ipykernel @ file:///croot/ipykernel_1737660677549/work
+ipython @ file:///croot/ipython_1734548052611/work
+ischedule==1.2.7
+itsdangerous==2.2.0
+jedi @ file:///croot/jedi_1733987392413/work
+Jinja2==3.1.6
+joycon-python==0.2.4
+jsonlines==4.0.0
+jsonschema==4.24.0
+jsonschema-specifications==2025.4.1
+jupyter_client @ file:///croot/jupyter_client_1737570961872/work
+jupyter_core @ file:///croot/jupyter_core_1751991368470/work
+jupyterlab_pygments==0.3.0
+jupyterlab_urdf==0.4.0
+kdl_parser_jvytee @ file:///home/krw517/krw_project/kdl_parser
+kiwisolver==1.4.8
+labmaze==1.0.6
+laser-geometry==2.7.1
+launch==3.4.5
+launch-ros==0.26.8
+launch-testing==3.4.5
+launch-testing-ros==0.26.8
+launch-xml==3.4.5
+launch-yaml==3.4.5
+lerobot==0.3.3
+lifecycle-msgs==2.0.2
+logging-demo==0.33.5
+loop-rate-limiters==1.1.2
+lxml==5.4.0
+map-msgs==2.4.1
+Markdown==3.8
+markdown-it-py==3.0.0
+MarkupSafe==3.0.2
+matplotlib==3.7.0
+matplotlib-inline @ file:///opt/conda/conda-bld/matplotlib-inline_1662014470464/work
+mdurl==0.1.2
+mediapy==1.2.4
+mergedeep==1.3.4
+meshcat==0.3.2
+message-filters==4.11.6
+mistune==3.1.3
+modern-robotics==1.1.1
+mpmath==1.3.0
+mujoco==3.1.0
+multidict==6.6.3
+multiprocess @ file:///home/conda/feedstock_root/build_artifacts/multiprocess_1647855903124/work
+mypy_extensions==1.1.0
+nav-msgs==5.3.6
+nbclient==0.10.2
+nbconvert==7.16.6
+nbformat==5.10.4
+nest-asyncio @ file:///croot/nest-asyncio_1708532673751/work
+networkx==3.4.2
+nodeenv==1.9.1
+numpy==1.26.4
+numpy-quaternion==2024.0.9
+nvidia-cublas-cu12==12.6.4.1
+nvidia-cuda-cupti-cu12==12.6.80
+nvidia-cuda-nvrtc-cu12==12.6.77
+nvidia-cuda-runtime-cu12==12.6.77
+nvidia-cudnn-cu12==9.5.1.17
+nvidia-cufft-cu12==11.3.0.4
+nvidia-cufile-cu12==1.11.1.6
+nvidia-curand-cu12==10.3.7.77
+nvidia-cusolver-cu12==11.7.1.2
+nvidia-cusparse-cu12==12.5.4.2
+nvidia-cusparselt-cu12==0.6.3
+nvidia-nccl-cu12==2.26.2
+nvidia-nvjitlink-cu12==12.6.85
+nvidia-nvtx-cu12==12.6.77
+omegaconf==2.3.0
+ompl==1.7.0
+opencv-python==4.12.0.88
+opencv-python-headless==4.11.0.86
+orderly-set==5.5.0
+osrf-pycommon==2.1.6
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1745345660/work
+pandas==2.3.1
+pandocfilters==1.5.1
+parso @ file:///croot/parso_1733963305961/work
+pcl-msgs==1.0.0
+pendulum-msgs==0.33.5
+pettingzoo==1.25.0
+pexpect @ file:///croot/pexpect_1750072593878/work
+pfzy==0.3.4
+pgraph-python==0.6.3
+pickleshare==0.7.5
+pillow==11.2.1
+pin==3.4.0
+pip-check-reqs==2.5.5
+pipreqs==0.5.0
+placo==0.9.14
+platformdirs @ file:///croot/platformdirs_1744273042065/work
+pre_commit==4.2.0
+progress==1.6
+prompt-toolkit @ file:///croot/prompt-toolkit_1704404351921/work
+propcache==0.3.2
+protobuf==6.31.0
+psutil @ file:///croot/psutil_1736367091698/work
+ptyprocess @ file:///tmp/build/80754af9/ptyprocess_1609355006118/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl
+pure-eval @ file:///opt/conda/conda-bld/pure_eval_1646925070566/work
+pure-python-adb==0.3.0.dev0
+pyarrow==20.0.0
+pycparser @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pycparser_1733195786/work
+pydantic==2.11.7
+pydantic_core==2.33.2
+pydot==4.0.0
+pygame==2.6.1
+pyglm==2.8.2
+Pygments @ file:///croot/pygments_1744664109463/work
+pyhocon @ file:///home/conda/feedstock_root/build_artifacts/pyhocon_1734849960990/work
+pyngrok==7.2.8
+pynput==1.8.1
+PyOpenGL @ file:///croot/pyopengl_1742371529764/work
+PyOpenGL-accelerate @ file:///croot/pyopengl-accelerate_1742374231788/work
+pyparsing @ file:///croot/pyparsing_1731445506121/work
+PyQt6==6.9.1
+PyQt6-Qt6==6.9.1
+PyQt6_sip==13.10.2
+pyquaternion==0.9.9
+pyrealsense2==2.55.1.6486
+pyroboplan==1.2.0
+pyserial==3.5
+PySocks @ file:///home/conda/feedstock_root/build_artifacts/pysocks_1733217236728/work
+pyspacemouse==1.1.4
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_1751104122/work
+python-qt-binding==2.2.1
+python-xlib==0.33
+pytz @ file:///home/conda/feedstock_root/build_artifacts/pytz_1742920838005/work
+PyYAML==6.0.2
+pyyaml-include==1.4.1
+pyzmq @ file:///croot/pyzmq_1734687138743/work
+qt-dotgraph==2.7.5
+qt-gui==2.7.5
+qt-gui-cpp==2.7.5
+qt-gui-py-common==2.7.5
+quality-of-service-demo-py==0.33.5
+Quaternion==3.5.2.post4
+rcl-interfaces==2.0.2
+rclpy==7.1.4
+rcutils==6.7.2
+referencing==0.36.2
+regex==2025.7.34
+requests @ file:///home/conda/feedstock_root/build_artifacts/requests_1749498106507/work
+rerun-sdk==0.22.1
+resource-retriever==3.4.4
+rhoban-cmeel-jsoncpp==1.9.4.9
+rich==14.0.0
+rmw-dds-common==3.1.0
+robopal==0.4.1
+robot_descriptions==1.18.0
+roboticstoolbox-python==1.1.1
+ros2action==0.32.4
+ros2bag==0.26.7
+ros2bag-mcap-cli==0.26.7
+ros2bag-sqlite3-cli==0.26.7
+ros2cli==0.32.4
+ros2component==0.32.4
+ros2doctor==0.32.4
+ros2interface==0.32.4
+ros2launch==0.26.8
+ros2lifecycle==0.32.4
+ros2multicast==0.32.4
+ros2node==0.32.4
+ros2param==0.32.4
+ros2pkg==0.32.4
+ros2run==0.32.4
+ros2service==0.32.4
+ros2topic==0.32.4
+rosbag2-interfaces==0.26.7
+rosbag2-py==0.26.7
+rosgraph-msgs==2.0.2
+rosidl-adapter==4.6.5
+rosidl-cli==4.6.5
+rosidl-cmake==4.6.5
+rosidl-generator-c==4.6.5
+rosidl-generator-cpp==4.6.5
+rosidl-generator-py==0.22.1
+rosidl-generator-type-description==4.6.5
+rosidl-parser==4.6.5
+rosidl-pycommon==4.6.5
+rosidl-runtime-py==0.13.1
+rosidl-typesupport-c==3.2.2
+rosidl-typesupport-cpp==3.2.2
+rosidl-typesupport-fastrtps-c==3.6.1
+rosidl-typesupport-fastrtps-cpp==3.6.1
+rosidl-typesupport-introspection-c==4.6.5
+rosidl-typesupport-introspection-cpp==4.6.5
+rpds-py==0.26.0
+rpyutils==0.4.1
+rqt-action==2.2.0
+rqt-bag==1.5.4
+rqt-bag-plugins==1.5.4
+rqt-console==2.2.1
+rqt-graph==1.5.4
+rqt-gui==1.6.0
+rqt-gui-py==1.6.0
+rqt-msg==1.5.1
+rqt-plot==1.4.3
+rqt-publisher==1.7.2
+rqt-py-common==1.6.0
+rqt-py-console==1.2.2
+rqt-reconfigure==1.6.2
+rqt-service-caller==1.2.1
+rqt-shell==1.2.2
+rqt-srv==1.2.2
+rqt-topic==1.7.3
+rtb-data==1.0.1
+safetensors==0.5.3
+scipy==1.15.2
+sensor-msgs==5.3.6
+sensor-msgs-py==5.3.6
+sentry-sdk==2.34.1
+service-msgs==2.0.2
+shape-msgs==5.3.6
+shapely==2.1.1
+Shimmy==2.0.0
+shtab==1.7.2
+six @ file:///home/conda/feedstock_root/build_artifacts/six_1733380938961/work
+smmap==5.0.2
+soupsieve==2.7
+spatialgeometry==1.1.0
+spatialmath-python==1.1.14
+sros2==0.13.3
+stable_baselines3==2.6.0
+stack-data @ file:///opt/conda/conda-bld/stack_data_1646927590127/work
+statistics-msgs==2.0.2
+std-msgs==5.3.6
+std-srvs==5.3.6
+stereo-msgs==5.3.6
+swift-sim==1.1.0
+sympy==1.14.0
+teleop-twist-keyboard==2.4.0
+tensorboard==2.19.0
+tensorboard-data-server==0.7.2
+termcolor==3.1.0
+tf2-geometry-msgs==0.36.12
+tf2-kdl==0.36.12
+tf2-msgs==0.36.12
+tf2-py==0.36.12
+tf2-ros-py==0.36.12
+tf2-sensor-msgs==0.36.12
+tf2-tools==0.36.12
+tinycss2==1.4.0
+toml==0.10.2
+tomli==2.2.1
+topic-monitor==0.33.5
+toppra==0.6.3
+torch==2.7.1
+torchcodec==0.5
+torchvision==0.22.1
+tornado @ file:///croot/tornado_1748956929273/work
+tqdm @ file:///home/conda/feedstock_root/build_artifacts/tqdm_1735661334605/work
+traitlets @ file:///croot/traitlets_1718227057033/work
+trajectory-msgs==5.3.6
+triton==3.3.1
+turtlesim==1.8.3
+type-description-interfaces==2.0.2
+typeguard==4.4.4
+typing-inspect==0.9.0
+typing-inspection==0.4.1
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1748959427/work
+tyro==0.9.26
+tzdata==2025.2
+u-msgpack-python==2.8.0
+unique-identifier-msgs==2.5.0
+ur_rtde==1.6.1
+urdf_parser_py==0.0.4
+urllib3 @ file:///home/conda/feedstock_root/build_artifacts/urllib3_1750271362675/work
+virtualenv==20.31.2
+visualization-msgs==5.3.6
+wandb==0.21.1
+wcwidth @ file:///croot/wcwidth_1750352883074/work
+webencodings==0.5.1
+websockets==15.0.1
+Werkzeug==3.1.3
+wrapt==1.17.2
+xarm==0.0.4
+xarm-python-sdk==1.15.3
+xxhash @ file:///home/conda/feedstock_root/build_artifacts/python-xxhash_1649442408890/work
+yarg==0.1.9
+yarl==1.20.1
+zipp==3.21.0
+zmq==0.0.0
+zstandard @ file:///croot/zstandard_1731356346222/work
